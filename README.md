@@ -19,7 +19,7 @@ A Django-based web application that converts spoken audio or typed text into cor
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Sinchana258/audio2sign.git
+git clone https://github.com/rakshithajc/Audio-text-sign-converter.git
 cd audio2sign
 ```
 ### 2. Create a Virtual Environment (Recommended)
@@ -40,3 +40,4 @@ Then go to http://127.0.0.1:8000 in your browser.
 
 ## License
 This project is licensed under the MIT License.
+
